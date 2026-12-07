@@ -9,6 +9,7 @@
 - **Languages**: 简体中文 · 繁體中文 · English · 日本語
 - **Palette**: ink black `#000000` (Qin) · paper white `#FFFFFF` · crimson `#9F363A` (Han)
 - **Font**: self-hosted LXGW WenKai subset (OFL), no external font CDN
+- **Standalone Android APK**: [**Jianjia Xi'an Input Method (`fcitx5-jianjia`)**](https://github.com/SiqYin/fcitx5-jianjia) ([Latest Release](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)) — single-APK Android build with precompiled southern-suburb & urban Xi'an dictionaries for zero-config typing
 
 ---
 
@@ -86,6 +87,8 @@ Full distribution rules and comparisons with Mandarin pinyin are documented in [
 ## 2. Site design
 
 This is a self-contained static web page with no backend server. It loads static JSON files and a self-hosted font subset directly in the browser, showing urban and southern-suburb readings side by side. Below the search area, a brief "Accents of Xi'an" panel illustrates the directional layout of Xi'an-type and Weinan-type accents around the Ming city wall as a schematic overview rather than administrative borders.
+
+To type Xi'an dialect directly on Android, install the standalone all-in-one [**Jianjia Xi'an Input Method (`fcitx5-jianjia`)**](https://github.com/SiqYin/fcitx5-jianjia) ([Latest Release APK](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)), which bundles the engine and precompiled dictionaries into one APK without needing a separate plugin or manual Deploy; for desktop Rime setups, see [xinganhua-fuvufa](https://github.com/SiqYin/xinganhua-fuvufa).
 
 ---
 
@@ -249,6 +252,7 @@ Pushes to `main` trigger `.github/workflows/static.yml`, publishing `index.html`
 - [Xi'an](https://github.com/osfans/MCPDict/blob/master/tools/tables/data/%E8%A5%BF%E5%AE%89.tsv), [Weinan](https://github.com/osfans/MCPDict/blob/master/tools/tables/data/%E6%B8%AD%E5%8D%97.tsv), [Lintong](https://github.com/osfans/MCPDict/blob/master/tools%2Ftables%2Fdata%2F%E4%B8%B4%E6%BD%BC%E6%96%B9%E8%A8%80%E8%AF%AD%E9%9F%B3%E7%A0%94%E7%A9%B6.tsv), and [Huaxian](https://github.com/osfans/MCPDict/blob/master/tools%2Ftables%2Fdata%2F%E5%8D%8E%E5%8E%BF.tsv) tables from [osfans/MCPDict](https://github.com/osfans/MCPDict).
 - **Southern-suburb sound data**: compiled from those four tables alongside Zhihu discussions on suburban sibilant mergers and checked character by character against the author's family speech — offered **for reference only**.
 - [xinganhua-fuvufa](https://github.com/SiqYin/xinganhua-fuvufa) for the Xi'an pinyin scheme, conversion scripts, and diagrams.
+- [fcitx5-jianjia (Jianjia Xi'an Input Method)](https://github.com/SiqYin/fcitx5-jianjia) ([Latest Release](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)) & [android-xinganhua](https://github.com/SiqYin/android-xinganhua) for standalone single-APK and split Android builds.
 - [OpenCC](https://github.com/BYVoid/OpenCC) for simplified/traditional tables; [LXGW WenKai](https://github.com/lxgw/LxgwWenKai) for typography; [wugniu_zyinzozin](https://github.com/SiqYin/wugniu_zyinzozin) for UI layout inspiration.
 
 ---

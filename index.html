@@ -413,7 +413,7 @@ footer .sig{letter-spacing:.1em;color:rgba(255,255,255,.66)}
 </main>
 
 <footer>
-  <div id="tFooter">字音取自 <a href="https://github.com/osfans/MCPDict" target="_blank" rel="noopener">MCPDict《西安》数据表</a><span class="sep">|</span>拼音方案 <a href="https://github.com/SiqYin/xinganhua-fuvufa" target="_blank" rel="noopener">西安话拼音</a><span class="sep">|</span>字体 <a href="https://github.com/lxgw/LxgwWenKai" target="_blank" rel="noopener">霞鹜文楷</a>（OFL）</div>
+  <div id="tFooter">字音取自 <a href="https://github.com/osfans/MCPDict" target="_blank" rel="noopener">MCPDict《西安》数据表</a><span class="sep">|</span>拼音方案 <a href="https://github.com/SiqYin/xinganhua-fuvufa" target="_blank" rel="noopener">西安话拼音</a><span class="sep">|</span>字体 <a href="https://github.com/lxgw/LxgwWenKai" target="_blank" rel="noopener">霞鹜文楷</a>（OFL）<br>独立安卓直装输入法：<a href="https://github.com/SiqYin/fcitx5-jianjia/releases/latest" target="_blank" rel="noopener">蒹葭西安话输入法（预编译单 APK 最新版）</a></div>
   <div class="sig" id="tSig">玄为秦，绛为汉<span class="sep">|</span>xinganhua-ziyencaxin<span class="sep">|</span>v0.9.3</div>
 </footer>
 
@@ -518,7 +518,7 @@ footer .sig{letter-spacing:.1em;color:rgba(255,255,255,.66)}
       fetch('data/xian.json?v=28').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
       fetch('data/nanjiao.json?v=28').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
       fetch('data/variants.json?v=28').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
-      fetch('data/i18n.json?v=28').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      fetch('data/i18n.json?v=29').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     ]).then(function (out) {
       out[0].forEach(function (rec) { byChar.set(rec.character, rec); });
       out[1].forEach(function (rec) { byCharNj.set(rec.character, rec); });

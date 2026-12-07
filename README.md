@@ -9,6 +9,7 @@
 - **界面语言**：简体中文 · 繁體中文 · English · 日本語
 - **页面配色**：墨黑 `#000000`（秦）· 素白 `#FFFFFF` · 绛红 `#9F363A`（汉）
 - **自托管字体**：霞鹜文楷子集（OFL），不依赖外部字体 CDN
+- **独立安卓直装包**：[**蒹葭西安话输入法（fcitx5-jianjia）**](https://github.com/SiqYin/fcitx5-jianjia)（[最新 Release APK](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)）—— 单 APK 整合输入法引擎与预编译南郊音／城区音词库，装上即打、无需额外插件或首次部署
 
 ---
 
@@ -88,6 +89,8 @@
 整站为纯静态单页应用，无后端服务或远程数据库，页面加载后只读取随站部署的 JSON 数据与本地字体子集，一次性把单个汉字在城区与南郊两套口音中的所有读法并排展开。
 
 页面下半部分附有「西安市的口音分区」简介与示意图：以明城墙内城区为中心环列四郊，城区、北郊、西郊大致归西安型，南郊、东郊大致归渭南型；图中两条虚线仅为方位示意，并非行政区划边界。
+
+若需在安卓手机上直接输入西安话，可安装独立单包发行版 [**蒹葭西安话输入法（fcitx5-jianjia）**](https://github.com/SiqYin/fcitx5-jianjia)（[最新直装包下载](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)），内置预编译南郊音／城区音词库，免去插件与首次部署步骤；桌面端与手动导入请见 [xinganhua-fuvufa](https://github.com/SiqYin/xinganhua-fuvufa)。
 
 ---
 
@@ -251,6 +254,7 @@ python tools/make_font.py
 - [西安话音档](https://github.com/osfans/MCPDict/blob/master/tools/tables/data/%E8%A5%BF%E5%AE%89.tsv)、[渭南话音档](https://github.com/osfans/MCPDict/blob/master/tools/tables/data/%E6%B8%AD%E5%8D%97.tsv)、[临潼话音档](https://github.com/osfans/MCPDict/blob/master/tools%2Ftables%2Fdata%2F%E4%B8%B4%E6%BD%BC%E6%96%B9%E8%A8%80%E8%AF%AD%E9%9F%B3%E7%A0%94%E7%A9%B6.tsv)、[华县话音档](https://github.com/osfans/MCPDict/blob/master/tools%2Ftables%2Fdata%2F%E5%8D%8E%E5%8E%BF.tsv)（[osfans/MCPDict](https://github.com/osfans/MCPDict)）。
 - **南郊话音档**无现成字表可依：在西安话、渭南话、临潼话、华县话音档底本上，参照知乎关于南郊音、东郊音平翘舌归并的讨论，并与本人及家人读音逐字核对而成，**仅供参考**。
 - [xinganhua-fuvufa](https://github.com/SiqYin/xinganhua-fuvufa) —— 西安话拼音方案本体、转写脚本与配图来源。
+- [fcitx5-jianjia（蒹葭西安话输入法）](https://github.com/SiqYin/fcitx5-jianjia)（[最新 Release](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)）与 [android-xinganhua](https://github.com/SiqYin/android-xinganhua) —— 西安话拼音的安卓独立单 APK 与分体安装包。
 - [OpenCC](https://github.com/BYVoid/OpenCC) —— 简繁字形对照表；[霞鹜文楷](https://github.com/lxgw/LxgwWenKai) —— 页面正文及音标字体（OFL）。
 - [wugniu_zyinzozin](https://github.com/SiqYin/wugniu_zyinzozin) —— 本站页面布局与浮窗交互参照。
 

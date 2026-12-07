@@ -9,6 +9,7 @@
 - **対応言語**：簡体中文 · 繁體中文 · English · 日本語
 - **配色**：黒 `#000000`（秦）・白 `#FFFFFF`・絳紅 `#9F363A`（漢）
 - **フォント**：霞鹜文楷サブセット（OFL）を自前配信（CDN 不使用）
+- **独立単体 Android 版**：[**蒹葭西安方言入力法（fcitx5-jianjia）**](https://github.com/SiqYin/fcitx5-jianjia)（[最新 Release APK](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)）—— プラグイン不要・事前コンパイル済み辞書を内蔵した単一 APK 版
 
 ---
 
@@ -86,6 +87,8 @@
 ## 2. サイトの構成
 
 サーバーや外部 DB を持たない単一ページ構成で、同梱の JSON とフォントのみを読み込んで城区音・南郊音を並べて表示します。検索欄の下には「西安市内のアクセント分布」として、明代城壁を囲む四郊における西安型と渭南型の位置関係を示す模式図を添えています。
+
+Android 端末でそのまま西安方言を入力したい場合は、事前コンパイル済み辞書を 1 本に同梱した独立 APK [**蒹葭西安方言入力法（fcitx5-jianjia）**](https://github.com/SiqYin/fcitx5-jianjia)（[最新直装版ダウンロード](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)）をご利用ください。PC 版向けの設定一式は [xinganhua-fuvufa](https://github.com/SiqYin/xinganhua-fuvufa) で公開しています。
 
 ---
 
@@ -249,6 +252,7 @@ python tools/make_font.py
 - [西安話](https://github.com/osfans/MCPDict/blob/master/tools/tables/data/%E8%A5%BF%E5%AE%89.tsv)・[渭南話](https://github.com/osfans/MCPDict/blob/master/tools/tables/data/%E6%B8%AD%E5%8D%97.tsv)・[臨潼話](https://github.com/osfans/MCPDict/blob/master/tools%2Ftables%2Fdata%2F%E4%B8%B4%E6%BD%BC%E6%96%B9%E8%A8%80%E8%AF%AD%E9%9F%B3%E7%A0%94%E7%A9%B6.tsv)・[華県話](https://github.com/osfans/MCPDict/blob/master/tools%2Ftables%2Fdata%2F%E5%8D%8E%E5%8E%BF.tsv) の各データ表（[osfans/MCPDict](https://github.com/osfans/MCPDict)）。
 - **南郊話の資料**：既成字表がないため上記四表を下敷きに知乎上の議論を参照し、筆者および家族の発音で一字ずつ照合した**参考資料**です。
 - [xinganhua-fuvufa](https://github.com/SiqYin/xinganhua-fuvufa) —— 西安方言ピンイン方案本体と図版データ。
+- [fcitx5-jianjia（蒹葭西安方言入力法）](https://github.com/SiqYin/fcitx5-jianjia)（[最新 Release](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)）・[android-xinganhua](https://github.com/SiqYin/android-xinganhua) —— Android 向け独立単体版および本体＋プラグイン分離版。
 - [OpenCC](https://github.com/BYVoid/OpenCC)（簡繁変換表）・[霞鹜文楷](https://github.com/lxgw/LxgwWenKai)（フォント）・[wugniu_zyinzozin](https://github.com/SiqYin/wugniu_zyinzozin)（画面設計の参照）。
 
 ---
